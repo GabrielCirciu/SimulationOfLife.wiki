@@ -12,7 +12,7 @@ general:
   admin-messages: true      # Send admin messages for commands (you shouldn't set this to false :) )
 ```
 
-### Hunger Settings
+### Exhaustion Settings
 
 ```yaml
 exhaustion:
