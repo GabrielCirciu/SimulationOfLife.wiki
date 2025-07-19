@@ -1,5 +1,3 @@
-## Configuration
-
 The plugin creates a `config.yml` file in the `plugins/SimulationOfLife/` directory. Here's what each section does:
 
 ### General Settings
