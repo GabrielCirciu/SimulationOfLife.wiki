@@ -1,5 +1,3 @@
-## Commands
-
 ### Admin Commands
 
 - `/simulationoflife reload` - Reload the plugin configuration
