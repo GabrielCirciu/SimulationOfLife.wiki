@@ -13,6 +13,6 @@
 
 ### Permissions
 
-- `simulationoflife.admin`   - Access to admin commands (default: op)
+- `simulationoflife.admin`    - Access to admin commands (default: op)
 - `simulationoflife.player`   - Access to only player commnands (default: true)
 - `simulationoflife.bypass`  - Bypass hunger reduction from block actions (default: false)
